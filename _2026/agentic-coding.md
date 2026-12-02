@@ -149,7 +149,7 @@ Side-by-side comparison in an empty repo (on Desktop or some other self-containe
 
 Not sure why the agent doesn't do this by default. You'd probably put that last sentence in a CLAUDE.md file.
 {% endcomment %}
-    - **AGENTS.md。** 多數程式開發代理支援 [AGENTS.md](https://agents.md/) 或類似機制（例如 Claude Code 會找 `CLAUDE.md`）作為代理專用 README。代理啟動時，會把 `AGENTS.md` 全文先放進上下文。你可以把跨多個工作階段都通用的指引寫在這裡（例如要求每次改完程式都跑型別檢查、說明單元測試怎麼跑、或提供可供代理瀏覽的第三方文件連結）。有些代理可自動產生這個檔案（例如 Claude Code 的 `/init` 指令）。真實案例可參考[這份](https://github.com/pydantic/pydantic-ai/blob/main/CLAUDE.md) `AGENTS.md`。
+    - **AGENTS.md。** 多數程式開發代理支援 [AGENTS.md](https://agents.md/) 或類似機制（例如 Claude Code 會找 `CLAUDE.md`）作為代理專用 README。代理啟動時，會把 `AGENTS.md` 全文先放進上下文。你可以把跨多個工作階段都通用的指引寫在這裡（例如要求每次改完程式都跑型別檢查、說明單元測試怎麼跑、或提供可供代理瀏覽的第三方文件連結）。有些代理可自動產生這個檔案（例如 Claude Code 的 `/init` 指令）。真實案例可參考[這份](https://github.com/pydantic/pydantic-ai/blob/main/AGENTS.md) `AGENTS.md`。
 {%- comment %}
 Dotbot example, CLAUDE.md that includes @DEVELOPMENT.md and says to always run the type checker and code formatter after making any changes to Python code.
 
